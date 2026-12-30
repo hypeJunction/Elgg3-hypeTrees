@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/hypetrees",
-    "version": "3.0.0",
     "type": "elgg-plugin",
     "description": "API for building hierarchical trees of entities",
     "homepage": "http://hypejunction.com",
@@ -21,6 +20,7 @@
         "installer-name": "hypeTrees"
     },
     "require": {
+        "elgg/elgg": "^3.0",
         "php": ">=7.0",
         "composer/installers": "~1.0"
     }
